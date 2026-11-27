@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#030811">
+<meta name="description" content="Gurukul Computer Classes course resources: notes, codes, exams, results and attendance.">
+<title>Course | Gurukul Computer Classes</title>
+<link rel="icon" type="image/png" href="../main-images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/styles.css">
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+<div class="ambient" aria-hidden="true"><canvas class="network-bg" id="net"></canvas></div>
+
+<header class="site-header">
+  <div class="wrap nav-shell">
+    <a class="brand" href="gurukul.html" aria-label="Back to Gurukul Computer Classes home">
+      <span class="brand-mark" aria-hidden="true"><img class="brand-avatar" src="../main-images/image.jpg" alt="" width="44" height="44"></span>
+      <span class="brand-copy"><strong>Gurukul Computer Classes</strong><span>Courses · Notes · Results</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="nav-links" id="primary-nav" aria-label="Main navigation">
+      <a href="gurukul.html#courses">Courses</a>
+      <a class="nav-contact" href="../work.html">Main site</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow enter"><span class="pulse" aria-hidden="true"></span><span id="code">Course</span></p>
+    <h1 class="display" id="title" style="margin-top:20px">Loading</h1>
+    <p class="hero-copy enter" style="--d:200ms" id="desc"></p>
+    <div class="actions enter" style="--d:300ms">
+      <a class="btn btn-primary" href="gurukul.html#courses">All courses</a>
+      <a class="btn btn-ghost" href="../work.html">Main site</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="resources">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">Course resources</span>
+      <h2 class="h2">Notes, codes, exams, results and attendance.</h2>
+    </div>
+    <div class="grid grid-3" id="links"></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <span>© <span data-year>2026</span> Gurukul Computer Classes. All Rights Reserved.</span>
+    <div class="footer-links">
+      <a href="gurukul.html">Back to Gurukul</a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/script.js"></script>
+<script>
+/* Course data. Each link opens its Google Drive folder in a new tab. */
+var COURSES = {
+  m2: {
+    sub: "M2-R5 / M2-R5.1",
+    code: "NVOLM201",
+    title: "Web Designing and Publishing",
+    desc: "Course resources for M2-R5 / M2-R5.1 (batch NVOLM201). Open any folder below to find notes, codes, exams, results and attendance.",
+    links: [
+      { name: "Notes", desc: "Class notes and study material.", url: "https://drive.google.com/drive/folders/1M2jOSHElLHqzuLyx36oSu-T2a9L0f6_j?usp=sharing" },
+      { name: "Codes", desc: "Practice codes and programs.", url: "https://drive.google.com/drive/folders/1RPVTy8C5xM9EIfAWaT--Zu3XYY15gbEg?usp=sharing" },
+      { name: "Exams", desc: "Exams and tests.", url: "https://drive.google.com/drive/folders/1vWux24hMQ9hx7skxF7hX4EzIDyEc3p2d?usp=sharing" },
+      { name: "Results", desc: "Test and exam results.", url: "https://drive.google.com/drive/folders/1b-vaeZG0zLDkiZQbUofEb1PLZMxNi62z?usp=sharing" },
+      { name: "Attendance", desc: "Attendance record for this batch.", url: "https://drive.google.com/drive/folders/1fOh3VePJ92I55GlxZTAut1pNLzdqXVVV?usp=sharing" }
+    ]
+  },
+  m3: {
+    sub: "M3-R5 / M3-R5.1",
+    code: "NVOLM301",
+    title: "Programming and Problem Solving Through Python",
+    desc: "Course resources for M3-R5 / M3-R5.1 (batch NVOLM301). Open any folder below to find notes, codes, exams, results and attendance.",
+    links: [
+      { name: "Notes", desc: "Class notes and study material.", url: "https://drive.google.com/drive/folders/1FEo_392QvDeBI-1WPqgaeDQ-1Ok-3aie?usp=sharing" },
+      { name: "Codes", desc: "Practice codes and programs.", url: "https://drive.google.com/drive/folders/135jtM4JnZjS_Ayg6pojkqVPIg4k74_RS?usp=sharing" },
+      { name: "Exams", desc: "Exams and tests.", url: "https://drive.google.com/drive/folders/1NEscMnLYm9uF_3hD1ulbteeJ0dnHYOw8?usp=sharing" },
+      { name: "Results", desc: "Test and exam results.", url: "https://drive.google.com/drive/folders/1ERPhHvTtHpne5s_Yvc5BkpWTx4W-4iPr?usp=sharing" },
+      { name: "Attendance", desc: "Attendance record for this batch.", url: "https://drive.google.com/drive/folders/11AY8lN6JgAWndB5OCvCIjNAREYpzJJr7?usp=sharing" }
+    ]
+  }
+};
+
+(function () {
+  var key = new URLSearchParams(window.location.search).get("c");
+  var c = COURSES[key] || { sub: "", code: "Not found", title: "Course not found", desc: "This course does not exist. Go back to Gurukul and choose again.", links: [] };
+
+  document.title = c.title + " | Gurukul Computer Classes";
+  document.getElementById("code").textContent = c.sub ? c.sub + " · " + c.code : c.code;
+  document.getElementById("title").textContent = c.title;
+  document.getElementById("desc").textContent = c.desc;
+
+  var grid = document.getElementById("links");
+  c.links.forEach(function (l) {
+    var a = document.createElement("a");
+    a.className = "card item lift";
+    a.href = l.url;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    var t = document.createElement("span"); t.className = "item-type"; t.textContent = "Google Drive";
+    var h = document.createElement("h3"); h.textContent = l.name;
+    var p = document.createElement("p"); p.textContent = l.desc;
+    var g = document.createElement("span"); g.className = "item-go"; g.textContent = "Open folder ↗";
+    a.append(t, h, p, g);
+    grid.appendChild(a);
+  });
+})();
+</script>
+</body>
+</html>
